@@ -1,4 +1,4 @@
-# Bir Çöp Adam Çiz: EPIC 2 Wiki
+# Draw a Stickman:EPIC 2 Wiki
 
 > Türkçe *Draw a Stickman: EPIC 2* rehberi **VoidTraveler** tarafından hazırlanmıştır.
 
