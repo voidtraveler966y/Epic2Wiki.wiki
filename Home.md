@@ -1,34 +1,40 @@
-# Draw a Stickman: EPIC 2 Wiki
+# Bir Çöp Adam Çiz: EPIC 2 Wiki
 
-> **VoidTraveler** tarafından hazırlanan Türkçe *Draw a Stickman: EPIC 2* rehberi.
+> Türkçe *Draw a Stickman: EPIC 2* rehberi **VoidTraveler** tarafından hazırlanmıştır.
 
 ---
 
-## 📌 İçerikler
+## 📌 İçindekiler
 
 ### 🎮 Oyun
-* [[Hikâye]]
-* [[Karakterler]]
+* [[Bölümler]]
+* [[Koleksiyonlar]]
 * [[Kalemler]]
 
 ### 🗺️ Bölümler
-* [[Bölüm 1 - A Sticky Situation]]
-* [[Bölüm 2 - The Wasteland]]
-* [[Bölüm 3 - The Ink Mine]]
-* [[Bölüm 4 - A Town in Need]]
-* [[Bölüm 5 - Snake Lake]]
-* [[Bölüm 6 - Frog Bog]]
-* [[Bölüm 7 - Snow Soliciting]]
-* [[Bölüm 8 - Inkvil Fortress]]
+* [[Bölüm 1 - Yapışkan Bir Durum]]
+* [[Bölüm 2 - Çorak Arazi]]
+* [[Bölüm 3 - Mürekkep Madeni]]
+* [[Bölüm 4 - İhtiyacı Olan Bir Kasaba]]
+* [[Bölüm 5 - Yılan Gölü]]
+* [[Bölüm 6 - Kurbağa Bataklığı]]
+* [[Bölüm 7 - Kar İsteme]]
+* [[Bölüm 8 - Inkvil Kalesi]]
 
 ### 🧩 Koleksiyonlar
-* [[Color Buddy'ler]]
-* [[Puzzle Parçaları]]
-* [[Secret Drawings]]
+* [[Renk Dostları]]
+* [[Bulmaca Parçaları]]
+* [[Gizli Çizimler]]
 
 ---
 
-## 🕳️ Drawn Below (DLC)
-* [[Drawn Below Hikâye|Hikâye]]
-* [[Drawn Below Bölümler|Bölümler]]
-* [[Drawn Below Koleksiyonlar|Koleksiyonlar]]
+## 🕳️ Aşağıda Çizilmiş (DLC)
+* [[Hikayenin Altında Çizilmiş|Hikaye]]
+* [[Bölümlerin Altında Çizilmiş|Bölümler]]
+* [[Koleksiyonların Altında Çizilmiş|Koleksiyonlar]]
+
+---
+
+## 🔗 Bağlantılar
+ 
+* [[VoidTraveler Kanalı]]
