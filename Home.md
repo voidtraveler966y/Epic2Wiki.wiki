@@ -8,8 +8,6 @@ VoidTraveler tarafından hazırlanan Türkçe Draw a Stickman: EPIC 2 rehberi
 
 - Hikâye
 - Karakterler
-- Düşmanlar
-- Bosslar
 - Kalemler
 
 ### Bölümler
@@ -28,21 +26,12 @@ VoidTraveler tarafından hazırlanan Türkçe Draw a Stickman: EPIC 2 rehberi
 - Color Buddy'ler
 - Puzzle Parçaları
 - Secret Drawings
-- Başarımlar
 
-### Drawn Below
+### Drawn Belown
 
 - Hikâye
 - Bölümler
-- Düşmanlar
-- Bosslar
 - Koleksiyonlar
-
-### Diğer
-
-- Glitchler
-- Kullanılmayan İçerikler
-- İlginç Bilgiler
 
 ---
 
