@@ -19,9 +19,6 @@ Draw a Stickman: EPIC 2 toplam 8 ana bölümden oluşmaktadır.
 
 ## Ayrıca Bakınız
 
-* [[Koleksiyonlar]]
-* [[Kalemler]]
-* [[Renk Dostları]]
-* [[Bulmaca Parçaları]]
+* [[Eksik Tamamlama Bölümleri]]
 * [[Gizli Çizimler]]
 ``
