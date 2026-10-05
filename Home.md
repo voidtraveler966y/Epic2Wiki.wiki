@@ -6,11 +6,6 @@
 
 ## 📌 İçindekiler
 
-### 🎮 Oyun
-* [[Bölümler]]
-* [[Koleksiyonlar]]
-* [[Kalemler]]
-
 ### 🗺️ Bölümler
 * [[Bölüm 1 - Yapışkan Bir Durum]]
 * [[Bölüm 2 - Çorak Arazi]]
@@ -28,10 +23,9 @@
 
 ---
 
-## 🕳️ Aşağıda Çizilmiş (DLC)
-* [[Hikayenin Altında Çizilmiş|Hikaye]]
-* [[Bölümlerin Altında Çizilmiş|Bölümler]]
-* [[Koleksiyonların Altında Çizilmiş|Koleksiyonlar]]
+## 🕳️ Drawn Belown (DLC)
+* [[Kalemlerin Yerleri]]
+* [[Boss Yerleri]]
 
 ---
 
