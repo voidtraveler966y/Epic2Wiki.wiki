@@ -1,7 +1,6 @@
 # İntro
 
-**Bu kısım oyunu ilk açtığınızda gelen kısımdır ve burada bir karakter çizmemizi ister.
-    Karakteri çizdiğimizde karakter hareketlenir ve tuvalin sağa aşağısındaki kalemle ona bir arkadaş çizmemizi ister çizdiğimiz arkadaş tuvalden aşağı atlayınca üstüne mürekkep dökülür ve kötü karakter olur. Sonra ana karakterimizde tuvalden iner ve kötü karakteri takip eder kötü karakter bir kitabın içine girip sayfalarını yırtar ve sonunda ana karakterimizde kitaba girer
+**İntro**, *Draw a Stickman: EPIC 2* oyununun açılış bölümüdür. Bu bölümde oyuncu kendi karakterini oluşturur ve hikâyenin ana olayları başlar. Çizilen arkadaş karakter mürekkeple yozlaşarak oyunun ana düşmanına dönüşür. Ardından büyülü kitabın sayfalarını yırtar ve kitabın içine kaçar. Oyuncunun karakteri de onu durdurmak için kitabın içine girerek maceraya başlar
 
 ---
 
@@ -10,7 +9,7 @@
 | Özellik | Detay |
 | :--- | :--- |
 | **Toplanabilir Eşyalar** | 1x Gizli Çizim |
-| **Zorluk Derecesi** | Kolay (Eğitim Bölümü) |
+| **Zorluk Derecesi** | Kolay (Tanıtım Bölümü) |
 
 ---
 
