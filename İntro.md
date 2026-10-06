@@ -1,27 +1,29 @@
-# Giriş
- 
-> Draw a Stickman: EPIC 2'nin açılış bölümü.
- 
----
- 
- 
-## 🎯 Bölümünde Yapılıcaklar
- 
-* Bu giriş bölümüdür ve burada 1 karakter çizmeniz istenir en başta.
-  Sonra aşağıdaki mavi kalemi alıp yaptığınız karaktere biz arkadaş çizmeniz gerekir
-* [Bölümün nasıl geçildiğini görmek için tıkla](https://www.youtube.com/watch?v=9pk7noDOVKs)
- 
+# İntro
+
+**Bu kısım oyunu ilk açtığınızda gelen kısımdır ve burada bir karakter çizmemizi ister.
+    Karakteri çizdiğimizde karakter hareketlenir ve tuvalin sağa aşağısındaki kalemle ona bir arkadaş çizmemizi ister çizdiğimiz arkadaş tuvalden aşağı atlayınca üstüne mürekkep dökülür ve kötü karakter olur. Sonra ana karakterimizde tuvalden iner ve kötü karakteri takip eder kötü karakter bir kitabın içine girip sayfalarını yırtar ve sonunda ana karakterimizde kitaba girer
+
 ---
 
+## 📋 Bölüm Bilgileri
 
-## 📙 Bölümünde Olan Şeyler
+| Özellik | Detay |
+| :--- | :--- |
+| **Toplanabilir Eşyalar** | 1x Gizli Çizim|
+| **Zorluk Derecesi** | Kolay (Eğitim Bölümü) |
 
-* İkinci olarak çizdiğiniz karakter tuvalden aşağı atlar ve tuvalin fırça yerinde duran mürekkep onun üstüne düşer ve karakter kötülükle kaplanır ve bir    kitabın içine girip kitabın sayfalarını yırtar ve ilk çizdiğiniz karakterle 2. çizdiğiniz karakterin peşinden kitaba girer.
----
- 
-## 🖍️ Gizli Çizimler
- 
-* Bölümün introsunda mavi kalemi almayıp hareket edip beklerseniz karakter yavaş yavaş sinirlenir ve sonuna kadar beklerseniz size derp adında bir çizim verilir.
-*[Gizli çizimin alındığı video](https://www.youtube.com/watch?v=8msvoPk7gTM) 
 ---
 
+## 🗺️ Adım Adım Tam Çözüm (Walkthrough)
+
+1. **Başlangıç :**
+   * Tuvale bir karakter çizeriz ve 
+   * 
+
+
+## 🧩 Koleksiyonlar (Collectibles)
+
+### ✏️ Gizli Çizimler
+* **Nasıl alınır:**karakteri çizdikten sonra mavi kalemi almayıp hareket etmeniz gerekir bu kadar bekleyince “Derp” adındaki gizli çizim gelir.
+
+---
