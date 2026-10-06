@@ -46,9 +46,9 @@
 
 
 ### ✏️ Gizli Çizimler
- 
-* **Tree Golem**
-* **Nasıl alınır?** bölümdeki bütün ağaçları yeşillendirirseniz "Tree Golem" ortaya çıkar.
-* **[Çizimin alındığı video için tıkla](https://youtu.be/TESPSMs-rDs)
 
+#### Tree Golem
+
+* **Nasıl alınır?** Bölümdeki tüm ağaçları Yaprak Kalemi ile canlandırın. Son ağacı da yeşillendirdiğinizde **Tree Golem** gizli çizimi ortaya çıkar.
+* [Çizimin alındığı video için tıkla](https://youtu.be/TESPSMs-rDs)
 ---
