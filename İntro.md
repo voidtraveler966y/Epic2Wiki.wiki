@@ -23,8 +23,7 @@
  
 * [Giriş kısmının oynandığı video için tıkla](https://youtu.be/9pk7noDOVKs)
 
-
-## 🧩 Koleksiyonlar (Collectibles)
+---
 
 ### ✏️ Gizli Çizimler
  
@@ -32,3 +31,7 @@
 * **Nasıl alınır?** Karakteri çizdikten sonra mavi kalemi almadan hareket edin. Bir süre beklerseniz **Derp** adlı gizli çizim ortaya çıkar.
 * **[Çizimin alındığı video için tıkla](https://youtu.be/8msvoPk7gTM)
 ---
+
+## 🔗 Sonraki Bölüm
+ 
+* [[Bölüm 1 - Yapışkan Bir Durum]]
