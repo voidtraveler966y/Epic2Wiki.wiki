@@ -36,7 +36,7 @@
 
 ### 🎨 Color Buddyler
 ***1. Color Buddy'nin konumu:** Bölümün orta kısımlarında, ana yolun alt/sağ tarafında kurumuş çalılıklarla kaplı gizli bir patika bulunur.
-***1. Color Buddy'nin konumu:** Bölümün başında aşağıdaki kayaları kazma ile kırdığınızda kayaların arkasında bulabilirsiniz.**[Video](https://youtu.be/1wLwLSEpGKk)**
+***1. Color Buddy'nin konumu:** Bölümün başında aşağıdaki kayaları kazma ile kırdığınızda kayaların arkasında bulabilirsiniz. [Video](https://youtu.be/1wLwLSEpGKk)
 
 
 
