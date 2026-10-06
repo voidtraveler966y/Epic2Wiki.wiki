@@ -15,14 +15,20 @@
 
 ## 🗺️ Adım Adım Tam Çözüm (Walkthrough)
 
-1. **Başlangıç :**
-   * Tuvale bir karakter çizeriz ve sol aşşağıdaki mavi kalemi alıp bitane kötü karakter çizeriz sonra tuvalden aşağı inince kitaba doğru gideriz
-   * [Giriş kısmının oynandığı video için tıkla](https://youtu.be/9pk7noDOVKs)
+1. **Başlangıç:**
+* Tuvale bir karakter çizin.
+* Daha sonra sol alttaki mavi kalemi kullanarak karakterinize bir arkadaş çizin.
+* Arkadaş karakter tuvalden aşağı atladığında üzerine mürekkep dökülür ve kötü karaktere dönüşür.
+* Kötü karakter kitabın sayfalarını yırtarak içine kaçar. Ardından ana karakter de onu takip etmek için kitabın içine girer.
+ 
+* [Giriş kısmının oynandığı video için tıkla](https://youtu.be/9pk7noDOVKs)
 
 
 ## 🧩 Koleksiyonlar (Collectibles)
 
 ### ✏️ Gizli Çizimler
-* **Nasıl alınır:**karakteri çizdikten sonra mavi kalemi almayıp hareket etmeniz gerekir bekleyince “Derp” adındaki gizli çizim gelir.
+ 
+* **Derp**
+* **Nasıl alınır?** Karakteri çizdikten sonra mavi kalemi almadan hareket edin. Bir süre beklerseniz **Derp** adlı gizli çizim ortaya çıkar.
 * **[Çizimin alındığı video için tıkla](https://youtu.be/8msvoPk7gTM)
 ---
