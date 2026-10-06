@@ -43,3 +43,12 @@
 
 
 ---
+
+
+### ✏️ Gizli Çizimler
+ 
+* **Tree Golem**
+* **Nasıl alınır?** bölümdeki bütün ağaçları yeşillendirirseniz "Tree Golem" ortaya çıkar.
+* **[Çizimin alındığı video için tıkla](https://youtu.be/TESPSMs-rDs)
+
+---
