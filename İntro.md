@@ -17,13 +17,13 @@
 ## 🗺️ Adım Adım Tam Çözüm (Walkthrough)
 
 1. **Başlangıç :**
-   * Tuvale bir karakter çizeriz ve 
-   * 
+   * Tuvale bir karakter çizeriz ve sol aşşağıdaki mavi kalemi alıp bitane kötü karakter çizeriz sonra tuvalden aşağı inince kitaba doğru gideriz
+   * [Giriş kısmının oynandığı video için tıkla](https://youtu.be/9pk7noDOVKs)
 
 
 ## 🧩 Koleksiyonlar (Collectibles)
 
 ### ✏️ Gizli Çizimler
 * **Nasıl alınır:**karakteri çizdikten sonra mavi kalemi almayıp hareket etmeniz gerekir bu kadar bekleyince “Derp” adındaki gizli çizim gelir.
-
+* **[Çizimin alındığı video için tıkla](https://youtu.be/8msvoPk7gTM)
 ---
