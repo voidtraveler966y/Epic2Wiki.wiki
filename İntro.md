@@ -24,6 +24,6 @@
 ## 🧩 Koleksiyonlar (Collectibles)
 
 ### ✏️ Gizli Çizimler
-* **Nasıl alınır:**karakteri çizdikten sonra mavi kalemi almayıp hareket etmeniz gerekir bu kadar bekleyince “Derp” adındaki gizli çizim gelir.
+* **Nasıl alınır:**karakteri çizdikten sonra mavi kalemi almayıp hareket etmeniz gerekir bekleyince “Derp” adındaki gizli çizim gelir.
 * **[Çizimin alındığı video için tıkla](https://youtu.be/8msvoPk7gTM)
 ---
