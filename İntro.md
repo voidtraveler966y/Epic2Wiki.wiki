@@ -9,7 +9,7 @@
 
 | Özellik | Detay |
 | :--- | :--- |
-| **Toplanabilir Eşyalar** | 1x Gizli Çizim|
+| **Toplanabilir Eşyalar** | 1x Gizli Çizim |
 | **Zorluk Derecesi** | Kolay (Eğitim Bölümü) |
 
 ---
