@@ -7,6 +7,7 @@
 ## 📌 İçindekiler
 
 ### 🗺️ Bölümler
+* [[İntro]]
 * [[Bölüm 1 - Yapışkan Bir Durum]]
 * [[Bölüm 2 - Çorak Arazi]]
 * [[Bölüm 3 - Mürekkep Madeni]]
