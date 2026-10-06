@@ -28,17 +28,19 @@
    * Yolun devamında karşınıza çıkan hafif yozlaşmış alanları ve küçük engelleri yaprak açtırarak güvenle aşın.
    * Bölümün sonundaki çıkış kapısına ulaşarak ilk seviyeyi tamamlayın.
 
+4. [Bölümün oynandığı video için tıklayın](https://youtu.be/d-Euk6wHhsM)
+
 ---
 
 ## 🧩 Koleksiyonlar (Collectibles)
 
 ### 🎨 Color Buddy
-* **Konum:** Bölümün orta kısımlarında, ana yolun alt/sağ tarafında kurumuş çalılıklarla kaplı gizli bir patika bulunur.
-* **Nasıl Alınır?** Çalıların üzerine **Yaprak Kalemi** ile yaprak çizerek onları canlandırın. Açılan gizli bölmenin içinde gizlenmiş **Color Buddy**'yi toplayabilirsiniz.
+***1. Color Buddy'nin konumu:** Bölümün orta kısımlarında, ana yolun alt/sağ tarafında kurumuş çalılıklarla kaplı gizli bir patika bulunur.
+
 
 ### 🧩 Puzzle Parçası
 * **Konum:** Çıkış kapısına gelmeden hemen önceki açık alanda yer alır.
-* **Nasıl Alınır?** Bölümün sonundaki ağaç grubunun arkasına gizlenmiştir. Tüm ağaçları Yaprak Kalemi ile yeşillendirdiğinizde arka taraftaki patika görünür hale gelir ve **Puzzle Parçası**'nı alabilirsiniz.
+
 
 ---
 
