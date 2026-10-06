@@ -9,7 +9,7 @@
 | Özellik | Detay |
 | :--- | :--- |
 | **Kazanılan Kalem** | 🍃 **Yaprak Kalemi** (*Leaf Pen*) |
-| **Toplanabilir Eşyalar** | 1x Color Buddy, 1x Puzzle Parçası |
+| **Toplanabilir Eşyalar** | 2x Color Buddy, 2x Puzzle Parçası |
 | **Zorluk Derecesi** | Kolay (Eğitim Bölümü) |
 
 ---
@@ -21,12 +21,12 @@
    * Çizim ekranı açıldığında ağaç dallarının üzerine yeşil yapraklar çizerek onları canlandırın ve geçit oluşturun.
 
 2. **Ağaçlar ve Engeller:**
-   * Kurumuş ve cansız duran ağaç gövdelerine Yaprak Kalemi ile çizim yaparak meyve/yaprak açmalarını sağlayın. 
+   * Kurumuş ve cansız duran ağaç gövdelerine Yaprak Kalemi ile çizim yaparak yaprak açmalarını sağlayın. 
    * Bu işlem çevredeki canlıları harekete geçirecek ve kapalı olan barikatların açılmasını sağlayacaktır.
 
 3. **Mürekkep Yaratıkları ile İlk Karşılaşma:**
    * Yolun devamında karşınıza çıkan hafif yozlaşmış alanları ve küçük engelleri yaprak açtırarak güvenle aşın.
-   * Bölümün sonundaki çıkış kapısına ulaşarak ilk seviyeyi tamamlayın.
+   * Bölümün sonundaki kitap sayfasına ulaşarak ilk seviyeyi tamamlayın.
 
 4. [Bölümün oynandığı video için tıklayın](https://youtu.be/d-Euk6wHhsM)
 
@@ -34,15 +34,12 @@
 
 ## 🧩 Koleksiyonlar (Collectibles)
 
-### 🎨 Color Buddy
+### 🎨 Color Buddyler
 ***1. Color Buddy'nin konumu:** Bölümün orta kısımlarında, ana yolun alt/sağ tarafında kurumuş çalılıklarla kaplı gizli bir patika bulunur.
 
 
-### 🧩 Puzzle Parçası
+### 🧩 Puzzle Parçaları
 * **Konum:** Çıkış kapısına gelmeden hemen önceki açık alanda yer alır.
 
 
 ---
-
-## 💡 İpuçları
-> **Not:** Takıldığınız yerlerde kurumuş görünen her bitki veya ağaç gövdesine Yaprak Kalemi sürmeyi deneyin. Yapraklar doğayı canlandırarak yeni yollar açar.
